@@ -1,0 +1,8 @@
+name: Test ARC Runner
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ap-github-self-runner
+    steps:
+      - run: echo "Hello from self-hosted runner!"
